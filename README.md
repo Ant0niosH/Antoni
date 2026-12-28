@@ -14,7 +14,7 @@ Business analyst based in Poznań, Poland, working where technology, finance and
 
 | Project | What it shows |
 |---|---|
-| [Product portfolio](product-portfolio/) | Three product concepts with pitch decks and screens: UnScroll, Flyconomy and Parkly, winner of a student startup competition |
+| [Product portfolio](product-portfolio/) | Three product concepts with pitch decks and screens: UnScroll, Flyconomy and Parkly (2nd place, "Pomysł na Biznes" 2025) |
 
 ## Contact
 

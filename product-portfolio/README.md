@@ -42,7 +42,7 @@ A collection of product concepts and pitch decks I've worked on. Each project re
 
 ![Parkly app screenshot](parkly/parkly-app-screenshot.png)
 
-🏆 Winner of a student startup competition.
+🏆 2nd place in "Pomysł na Biznes" (8th edition, 2025), a business idea competition at Poznań University of Economics and Business.
 
 **Problem:** Drivers waste time and fuel circling city centers looking for available, affordably-priced parking.
 
