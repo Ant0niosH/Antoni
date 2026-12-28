@@ -2,10 +2,10 @@
 
 def jest_pierwsza(n):
     jest_p=True
-    fpr l in range (2,n)
-    if n % k == 0:
-        jest_p = False
-    return jest_P
+    for k in range (2,n):
+        if n % k == 0:
+            jest_p = False
+    return jest_p
 
 import random
 print("Tworzenie listy 200 lczb z zakresu od 2 do 1000")

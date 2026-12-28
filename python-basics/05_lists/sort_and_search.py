@@ -45,6 +45,6 @@ else:
         for k in range(len(tab)):
             if liczba == tab[k]:
                 print("Ta liczba jest elementem listy o wskaźniku:", k)
-        else:
-            print("Ta liczba nie jest elementem tej listy")
+    else:
+        print("Ta liczba nie jest elementem tej listy")
 input("Naciśnij enter")

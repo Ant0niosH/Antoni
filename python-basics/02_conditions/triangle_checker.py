@@ -4,90 +4,32 @@
 bokA = int(input("Podaj bok a: "))
 bokB = int(input("Podaj bok b: "))
 bokC = int(input("Podaj bok c: "))
-obwod = bokA + bokB + bokC
-polobwod = (bokA + bokB + bokC)/2
-pole = (polobwod*(polobwod-bokA)*(polobwod-bokB)*(polobwod-bokC)) **(1/2)
-if(bokA <= 0):
-    print("Podaleś błędne wymiary boków.")
-elif(bokB <= 0):
-    print("Podaleś błędne wymiary boków.")
-elif(bokC <= 0):
-    print("Podaleś błędne wymiary boków.")    
+#po posortowaniu c jest zawsze najdłuższym bokiem
+a, b, c = sorted([bokA, bokB, bokC])
+
+if a <= 0:
+    print("Podałeś błędne wymiary boków.")
+elif a + b <= c:
+    print("Trójkąt o podanych wymiarach nie istnieje.")
 else:
-    if(bokA + bokB < bokC):
-        print ("Trójkąt o podanych wymiarach nie istnieje.")
-    elif(bokB + bokC < bokA):
-        print ("Trójkąt o podanych wymiarach nie istnieje.")
-    elif(bokA + bokC < bokB):
-        print ("Trójkąt o podanych wymiarach nie istnieje.")
+    if a == c:
+        print("Trójkąt jest równoboczny")
+    elif a == b or b == c:
+        print("Trójkąt jest równoramienny")
     else:
-        if(bokA == bokB == bokC):
-            print("Trójkąt jest równoboczny")
-            if(bokA**2 + bokB**2 == bokC**2):
-                print("Trójkąt prostokątny")
-                print("Obwód wynosi=", obwod)
-                print("Pole wynosi=", pole)
-            elif(bokA**2 + bokB**2 < bokC**2):
-                print("Trójkąt ostrokątny")
-                print("Obwód wynosi=", obwod)
-                print("Pole wynosi=", pole)
-            else:
-                print("Trójkąt rozwartokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-        elif(bokC== bokA):
-            print("Trójkąt  jest równoramienny")
-            if(bokA**2 + bokB**2 == bokC**2):
-                print("Trójkąt prostokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            elif(bokA**2 + bokB**2 < bokC**2):
-                print("Trójkąt ostrokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            else:
-                print("Trójkąt rozwartokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-        elif(bokB== bokA):
-            print("Trójkąt  jest równoramienny")
-            if(bokA**2 + bokB**2 == bokC**2):
-                print("Trójkąt prostokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            elif(bokA**2 + bokB**2 < bokC**2):
-                print("Trójkąt ostrokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            else:
-                print("Trójkąt rozwartokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-        elif(bokC== bokB):
-            print("Trójkąt  jest równoramienny")
-            if(bokA**2 + bokB**2 == bokC**2):
-                print("Trójkąt prostokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            elif(bokA**2 + bokB**2 < bokC**2):
-                print("Trójkąt ostrokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            else:
-                print("Trójkąt rozwartokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-        else:
-            print("Trójkąt jest różnoboczny")
-            if(bokA**2 + bokB**2 == bokC**2):
-                print("Trójkąt prostokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            elif(bokA**2 + bokB**2 < bokC**2):
-                print("Trójkąt ostrokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
-            else:
-                print("Trójkąt rozwartokątny")
-                print("Obwód wynosi= ", obwod)
-                print("Pole wynosi= ", pole)
+        print("Trójkąt jest różnoboczny")
+
+    #twierdzenie Pitagorasa rozstrzyga o rodzaju kątów
+    if a**2 + b**2 == c**2:
+        print("Trójkąt prostokątny")
+    elif a**2 + b**2 > c**2:
+        print("Trójkąt ostrokątny")
+    else:
+        print("Trójkąt rozwartokątny")
+
+    #pole ze wzoru Herona
+    obwod = a + b + c
+    p = obwod / 2
+    pole = (p * (p-a) * (p-b) * (p-c)) ** 0.5
+    print("Obwód wynosi =", obwod)
+    print("Pole wynosi =", pole)

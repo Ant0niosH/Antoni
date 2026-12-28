@@ -4,7 +4,7 @@
 haslo = ""
 bledneHaslo = 0
 while haslo!="ABC":
-    haslo == input("Podaj hasło: ")
+    haslo = input("Podaj hasło: ")
     if haslo =="ABC":
         print("Prawidłowe hasło")
     else:

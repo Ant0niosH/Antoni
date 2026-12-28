@@ -1,8 +1,8 @@
 #Antoni Handschuh
-#zmienne liczbowe liczby całkowite
+#zmienne liczbowe rzeczywiste
 print ("Wprowadzenie zmiennych liczbowych (rzeczywistych)")
-a = float(input("Podaj liczbę całkowitą: "))
-b = float(input("Podaj drugą liczbę całkowitą: "))
+a = float(input("Podaj liczbę rzeczywistą: "))
+b = float(input("Podaj drugą liczbę rzeczywistą: "))
 print ("a=", a, " b=", b)
 print ("a+b =", a + b)
 print ("a-b =", a - b)

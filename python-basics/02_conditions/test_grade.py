@@ -16,5 +16,5 @@ elif wynik>=50:
 elif wynik>=30:
     print("ocena: DOPUSZCZAJĄCY")
 else:
-    prin("ocena: NIEDOSTATECZNY")
+    print("ocena: NIEDOSTATECZNY")
 input("Wciśnij eneter")

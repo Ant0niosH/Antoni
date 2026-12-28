@@ -1,6 +1,6 @@
 # Startup & Product Portfolio
 
-A collection of product concepts and pitch decks I've designed and developed — several of which won student startup competitions. Each project reflects an end-to-end product process: identifying a real user problem, defining the solution and business model, and pitching it to a jury or industry partners.
+A collection of product concepts and pitch decks I've worked on. Each project reflects an end-to-end product process: identifying a real user problem, defining the solution and business model, and pitching it to a jury or industry partners.
 
 ---
 
@@ -12,9 +12,9 @@ A collection of product concepts and pitch decks I've designed and developed —
 
 **Solution:** UnScroll nudges users back to real life with witty, personalized notifications that call out unproductive scrolling in the moment — turning a boring screen-time stat into something people actually pay attention to.
 
-**My role:** Product concept, pitch deck design, positioning against competitors (habit trackers, app blockers).
+**My role:** Part of a five-person team: product concept, pitch deck design, positioning against competitors (habit trackers, app blockers).
 
-![Benefits slide](unscroll/benefits.jpg)
+![Competitor map: UnScroll against habit trackers and app blockers](unscroll/benefits.jpg)
 
 📄 [Full pitch deck (PDF)](unscroll/UnScroll-Pitch-Deck.pdf)
 
@@ -48,8 +48,4 @@ A collection of product concepts and pitch decks I've designed and developed —
 
 ---
 
-## About me
-
-Computer Science & Econometrics student (Poznań University of Economics and Business) with a strong interest in product management and building digital solutions from problem to pitch. I enjoy translating a user need into a clear product story — and, apparently, winning a competition or two along the way. 🙂
-
-📫 Get in touch: *[handschuh.antoni@gmail.com]* · 
+[Back to all projects](../README.md)
