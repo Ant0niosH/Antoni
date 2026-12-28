@@ -18,6 +18,8 @@ A collection of product concepts and pitch decks I've worked on. Each project re
 
 📄 [Full pitch deck (PDF)](unscroll/UnScroll-Pitch-Deck.pdf)
 
+*The Moomin character appears in these slides only because they were made for a student competition. It belongs to its rights holders, is not part of the product, and this project is not affiliated with them.*
+
 ---
 
 ## ✈️ Flyconomy — *Smarter flight price predictions*
@@ -39,6 +41,8 @@ A collection of product concepts and pitch decks I've worked on. Each project re
 ## 🅿️ Parkly — *Find parking near you*
 
 ![Parkly app screenshot](parkly/parkly-app-screenshot.png)
+
+🏆 Winner of a student startup competition.
 
 **Problem:** Drivers waste time and fuel circling city centers looking for available, affordably-priced parking.
 

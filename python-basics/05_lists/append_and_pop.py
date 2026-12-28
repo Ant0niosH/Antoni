@@ -1,4 +1,4 @@
-#kubus
+#Antoni Handschuh
 #wykorzystanie listy append
 import random
 print('tworzenie listy (tablicy) 20 elementowej i operancje na niej program 20')
